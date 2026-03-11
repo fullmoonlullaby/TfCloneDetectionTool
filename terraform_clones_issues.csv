@@ -1,0 +1,61 @@
+ID,Stato,Titolo,Repository,URL,Data Creazione
+4040735282,open,Deduplicate shared variable definitions across environments,accuser-dev/atlas,https://github.com/accuser-dev/atlas/issues/267,2026-03-08 07:18:27+00:00
+1038226139,open,terraform refactoring to avoid duplicated code (stage vs. prod),wellcomecollection/goobi-infrastructure,https://github.com/wellcomecollection/goobi-infrastructure/issues/411,2021-10-28 08:18:31+00:00
+3670708583,open,Conditional logic is complex and duplicated for both backend and frontend deploy jobs,fpittelo/alpinebot2,https://github.com/fpittelo/alpinebot2/issues/45,2025-11-27 10:04:53+00:00
+3906898512,open,Have one simpleinfra IaC solution,rust-lang/simpleinfra,https://github.com/rust-lang/simpleinfra/issues/962,2026-02-06 13:56:42+00:00
+4023082923,open,⛰Establish AI Gateway as a Core Justice Data Platform Capability,ministryofjustice/analytical-platform,https://github.com/ministryofjustice/analytical-platform/issues/9845,2026-03-04 17:03:18+00:00
+1619213702,open,API: cleanup logic shared between REST and Websocket,pnadolny13/gif-judge,https://github.com/pnadolny13/gif-judge/issues/33,2023-03-10 16:03:50+00:00
+2099989050,open,make Pack composition more modular by using Pack dependencies,workloads/nomad-pack-registry,https://github.com/workloads/nomad-pack-registry/issues/23,2024-01-25 09:52:59+00:00
+3499588027,open,Review ownership of modules hosted in `modernisation-platform-environments` repo,ministryofjustice/modernisation-platform,https://github.com/ministryofjustice/modernisation-platform/issues/11705,2025-10-09 15:15:21+00:00
+708092842,open,Common submodule detector,claranet/terraform-signalfx-detectors,https://github.com/claranet/terraform-signalfx-detectors/issues/105,2020-09-24 11:33:08+00:00
+4042360498,open,build(rust): evaluate lint configuration consolidation for 14 independent Rust crates,microsoft/edge-ai,https://github.com/microsoft/edge-ai/issues/233,2026-03-08 22:49:02+00:00
+3244685538,open,[MEDIUM] Simplify Code Complexity and Modernize Terraform Syntax,lgallard/terraform-aws-cognito-user-pool,https://github.com/lgallard/terraform-aws-cognito-user-pool/issues/224,2025-07-19 00:30:49+00:00
+490022036,open,Extract TF module to encapsulate generation of resource identifiers,microsoft/cobalt,https://github.com/microsoft/cobalt/issues/275,2019-09-05 21:37:22+00:00
+1853590312,open,IAM role creation/update sets incorrect subject value,DNXLabs/terraform-aws-eks-lb-controller,https://github.com/DNXLabs/terraform-aws-eks-lb-controller/issues/34,2023-08-16 16:46:45+00:00
+3246579583,open,[FEATURE] Develop a Flexible AWS S3 Bucket Module,ThiagoPanini/tfbox,https://github.com/ThiagoPanini/tfbox/issues/14,2025-07-20 18:40:31+00:00
+1831844592,open,Modify raw iam resources to terraform-aws-iam module,aws-ia/terraform-aws-eks-blueprints-addons,https://github.com/aws-ia/terraform-aws-eks-blueprints-addons/issues/222,2023-08-01 18:53:40+00:00
+3987050884,closed,Fix BFF tenancy admin route dispatch and CloudFront logging ACL compatibility regressions,j3brns/tf-harness-acore,https://github.com/j3brns/tf-harness-acore/issues/93,2026-02-25 03:56:07+00:00
+4016963688,closed,Terraform Destroy Failed : Destroying kubeflow deployment is failing,canonical/charmed-kubeflow-solutions,https://github.com/canonical/charmed-kubeflow-solutions/issues/134,2026-03-03 14:24:04+00:00
+3385773770,open,Clarification on the `2.2.0` tag/release issue,cloudposse/terraform-aws-vpc,https://github.com/cloudposse/terraform-aws-vpc/issues/164,2025-09-04 23:13:17+00:00
+931983718,open,Distributed trace with checkout and anti-fraud functions is not connected in Elastic APM,cyrille-leclerc/my-serverless-shopping-cart,https://github.com/cyrille-leclerc/my-serverless-shopping-cart/issues/1,2021-06-28 20:54:19+00:00
+1972156477,open,Not able to upgrade AKS cluster using terraform module - Minor version of node pool version 27 is bigger than control plane version,Azure/terraform-azurerm-aks,https://github.com/Azure/terraform-azurerm-aks/issues/465,2023-11-01 11:05:22+00:00
+1261853751,open," Wandb local - API key must be 40 characters long, yours was 58",wandb/server,https://github.com/wandb/server/issues/75,2022-06-06 13:32:39+00:00
+1792052362,open,Wrong GEFF image shown in README?,Snowflake-Labs/terraform-snowflake-storage-integration-aws,https://github.com/Snowflake-Labs/terraform-snowflake-storage-integration-aws/issues/25,2023-07-06 18:41:59+00:00
+3783921859,open,🌐 Add New Relic Browser Monitoring to AWSMisconfigurationService,newrelic-copilot/AWSMisconfigurationService,https://github.com/newrelic-copilot/AWSMisconfigurationService/issues/18,2026-01-06 06:28:04+00:00
+3783812458,open,🌐 Add New Relic Browser Monitoring to AWSMisconfigurationService,newrelic-copilot/AWSMisconfigurationService,https://github.com/newrelic-copilot/AWSMisconfigurationService/issues/15,2026-01-06 05:38:29+00:00
+3880116581,open,EMR studio - failure to create,terraform-aws-modules/terraform-aws-emr,https://github.com/terraform-aws-modules/terraform-aws-emr/issues/50,2026-01-31 21:18:55+00:00
+2533016430,open,[AVM Module Issue]: Error: Output refers to sensitive values,Azure/terraform-azurerm-avm-res-containerregistry-registry,https://github.com/pnadolny13/gif-judge/issues/33,2024-09-18 08:02:37+00:00
+1643907563,open,Move iam-required-permissions.md into a terraform file.,finos/terraform-aws-cfi-eks,https://github.com/finos/terraform-aws-cfi-eks/issues/15,2023-03-28 13:03:11+00:00
+3894133864,open,bus_name must match event_source_name,terraform-aws-modules/terraform-aws-eventbridge,https://github.com/terraform-aws-modules/terraform-aws-eventbridge/issues/194,2026-02-04 02:02:52+00:00
+3670912465,open,Error: Provider produced inconsistent result after apply while creating aws_odb_network_peering_connection,oci-landing-zones/terraform-oci-multicloud-aws,https://github.com/oci-landing-zones/terraform-oci-multicloud-aws/issues/20,2025-11-27 11:02:41+00:00
+822587330,open,Error putting S3 policy: AccessDenied: Access Denied,riboseinc/terraform-aws-s3-cloudfront-redirect,https://github.com/riboseinc/terraform-aws-s3-cloudfront-redirect/issues/5,2021-03-04 23:15:28+00:00
+2969598658,open,Gradle Scan publishing fails,cirruslabs/linux-image-templates,https://github.com/cirruslabs/linux-image-templates/issues/51,2025-04-03 13:30:14+00:00
+3908514432,open,Platform review: findings and action items,aceakash/digital-ocean-vps-setup,https://github.com/aceakash/digital-ocean-vps-setup/issues/1,2026-02-06 21:40:57+00:00
+3499148843,open,Install maintenance window task incorrectly uses scan logs S3 prefix instead of install logs prefix,cloudposse/terraform-aws-ssm-patch-manager,https://github.com/cloudposse/terraform-aws-ssm-patch-manager/issues/72,2025-10-09 13:19:18+00:00
+3933800329,open,Module creation breaking when username is blank,terraform-aws-modules/terraform-aws-rds,https://github.com/terraform-aws-modules/terraform-aws-rds/issues/619,2026-02-12 20:13:07+00:00
+2660466348,open,Error: Variables not allowed,vehagn/homelab,https://github.com/vehagn/homelab/issues/143,2024-11-15 01:17:47+00:00
+2480743707,open,Attempting to change description field in awscc_iotsitewise_asset_model resource throws AWS SDK Go Service Operation Incomplete error,hashicorp/terraform-provider-awscc,https://github.com/hashicorp/terraform-provider-awscc/issues/1967,2024-08-22 13:04:47+00:00
+1117443603,open,provisioning error when bustable instance parameter `baseline_ocpu_utilization` is used with incompatible shapes,oracle-terraform-modules/terraform-oci-compute-instance,https://github.com/oracle-terraform-modules/terraform-oci-compute-instance/issues/90,2022-01-28 14:03:59+00:00
+3631270287,open,Documentation & Developer Experience,Josuto/high-availability-app,https://github.com/Josuto/high-availability-app/issues/8,2025-11-16 23:30:04+00:00
+834115866,open,add validation memory quantity for Flex shapes,oracle-terraform-modules/terraform-oci-compute-instance,https://github.com/oracle-terraform-modules/terraform-oci-compute-instance/issues/62,2021-03-17 19:39:32+00:00
+3046975599,open,[Feature Request]: Add private endpoint groupId/subresources to the private_dns_zone_resource_ids output map,Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones,https://github.com/Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones/issues/77,2025-05-07 19:34:13+00:00
+3922040943,open,refactor(k8s/infra): Deduplicate bucket name for processor aircraft DB config,ClementV78/CloudRadar,https://github.com/ClementV78/CloudRadar/issues/376,2026-02-10 15:13:37+00:00
+525157068,open,Refactor to use module acm-certificate to create the cert,techservicesillinois/terraform-aws-cloudfront-distribution,https://github.com/techservicesillinois/terraform-aws-cloudfront-distribution/issues/14,2019-11-19 17:32:01+00:00
+3227572278,open,Refactor the aws_security_group and aws_route_table for improving the code duplication,thnbao22/Terraform-ECS-EC2LaunchType,https://github.com/thnbao22/Terraform-ECS-EC2LaunchType/issues/1,2025-07-14 06:45:44+00:00
+2402869062,open,PROPOSAL - refactor the templates to be more composable to reduce the amount of repetition,konstructio/gitops-template,https://github.com/konstructio/gitops-template/issues/773,2024-07-11 10:47:07+00:00
+3992956187,closed,refactor: deduplicate AMI data source across modules,JacobPEvans/tf-splunk-aws,https://github.com/JacobPEvans/tf-splunk-aws/issues/21,2026-02-26 02:55:46+00:00
+3705954273,open,Refactor Pipeline Handling and Poetry Environment Usage for Fabric Content Deployment,Ensono/stacks-azure-fabric,https://github.com/Ensono/stacks-azure-fabric/issues/33,2025-12-08 11:33:24+00:00
+3864518251,closed,Simplify project and remove duplication,ryanmcafee/homelab,https://github.com/ryanmcafee/homelab/issues/48,2026-01-28 09:44:11+00:00
+3971594716,closed,refactor: optimize AI agent skills for context effectiveness,holdennguyen/homelab,https://github.com/holdennguyen/homelab/issues/59,2026-02-21 07:41:47+00:00
+1943587503,open,Need to make this code modular ,Ayush2948/Terraform-Architecture,https://github.com/Ayush2948/Terraform-Architecture/issues/1,2023-10-14 22:35:04+00:00
+3755844055,closed,refactor: Extract shared logic to reduce workflow duplication,wangzitian0/infra,https://github.com/wangzitian0/infra/issues/349,2025-12-23 02:58:48+00:00
+3751554604,closed,refactor: migrate to Terragrunt to reduce 77% config duplication,wangzitian0/infra,https://github.com/wangzitian0/infra/issues/328,2025-12-21 20:05:44+00:00
+3864503495,closed,Centralize all configuration under ./configuration directory,ryanmcafee/homelab,https://github.com/ryanmcafee/homelab/issues/32,2026-01-28 09:41:06+00:00
+3864599192,closed,Support region mapping indonesiacentral,Azure/sap-automation,https://github.com/Azure/sap-automation/issues/1007,2026-01-28 10:00:32+00:00
+3931580516,closed,🔔 Alert specific team when a deployment fails,alphagov/govuk-infrastructure,https://github.com/alphagov/govuk-infrastructure/issues/3678,2026-02-12 12:21:59+00:00
+3470527751,closed,🚨 CRITICAL: Refactor ptn-azure-vnet-extension/outputs.tf (901 lines → <200),rpothin/ppcc25-terraform-power-platform-governance,https://github.com/rpothin/ppcc25-terraform-power-platform-governance/issues/36,2025-09-30 18:07:30+00:00
+3673766940,closed,Refactor Incus profiles to use composition pattern,accuser-dev/atlas,https://github.com/accuser-dev/atlas/issues/141,2025-11-28 06:31:12+00:00
+3244685538,open,[MEDIUM] Simplify Code Complexity and Modernize Terraform Syntax,lgallard/terraform-aws-cognito-user-pool,https://github.com/lgallard/terraform-aws-cognito-user-pool/issues/224,2025-07-19 00:30:49+00:00
+3386425650,closed,Refactor: Use envFrom in deployments instead of enumerating all env vars from secrets,wri/project-zeno-deploy,https://github.com/wri/project-zeno-deploy/issues/84,2025-09-05 06:26:52+00:00
+3425615042,closed,🐞 SFTP Ingestion Security Group Duplicate Rule,ministryofjustice/analytical-platform,https://github.com/ministryofjustice/analytical-platform/issues/8857,2025-09-17 10:10:17+00:00
+3284551556,closed,Refactor: Eliminate duplicate ECR repository resources,lgallard/terraform-aws-ecr,https://github.com/lgallard/terraform-aws-ecr/issues/121,2025-08-01 16:54:55+00:00
